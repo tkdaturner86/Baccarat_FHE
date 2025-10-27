@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\demo\manager-frontend-validator\mock.adoc
+// Generated at: 2025-10-27T09:57:48.413Z
